@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-22T15:40:02.222Z",
+  "last_updated": "2026-12-22T21:17:22.656Z",
   "summary": {
     "total_apis": 36,
     "total": 36,
-    "operational": 17,
-    "degraded": 17,
+    "operational": 23,
+    "degraded": 11,
     "down": 2,
-    "average_response_ms": 1049,
-    "avg_response_ms": 1049,
+    "average_response_ms": 816,
+    "avg_response_ms": 816,
     "system_status": "partial_outage"
   },
   "apis": [
@@ -22,12 +22,6 @@
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 186,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "operational",
@@ -309,6 +303,12 @@
           "status": "operational",
           "response_ms": 214,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 214,
+          "http_code": 200
         }
       ]
     },
@@ -319,16 +319,10 @@
       "url": "https://wttr.in/London?format=j1",
       "docs_url": "https://github.com/chubin/wttr.in",
       "status": "operational",
-      "response_ms": 502,
+      "response_ms": 539,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 618,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -610,6 +604,12 @@
           "status": "operational",
           "response_ms": 502,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 539,
+          "http_code": 200
         }
       ]
     },
@@ -620,16 +620,10 @@
       "url": "https://api.sunrisesunset.io/json?lat=38.907192&lng=-77.036871",
       "docs_url": "https://sunrisesunset.io/api",
       "status": "operational",
-      "response_ms": 372,
+      "response_ms": 228,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 273,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "operational",
@@ -911,6 +905,12 @@
           "status": "operational",
           "response_ms": 372,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 228,
+          "http_code": 200
         }
       ]
     },
@@ -921,16 +921,10 @@
       "url": "https://api.weather.gov/points/38.8894,-77.0352",
       "docs_url": "https://www.weather.gov/documentation/services-web-api",
       "status": "operational",
-      "response_ms": 228,
+      "response_ms": 231,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 320,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "operational",
@@ -1212,6 +1206,12 @@
           "status": "operational",
           "response_ms": 228,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 231,
+          "http_code": 200
         }
       ]
     },
@@ -1222,16 +1222,10 @@
       "url": "https://pokeapi.co/api/v2/pokemon/1",
       "docs_url": "https://pokeapi.co/docs/v2",
       "status": "operational",
-      "response_ms": 274,
+      "response_ms": 273,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 201,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "operational",
@@ -1513,6 +1507,12 @@
           "status": "operational",
           "response_ms": 274,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 273,
+          "http_code": 200
         }
       ]
     },
@@ -1523,16 +1523,10 @@
       "url": "https://dog.ceo/api/breeds/image/random",
       "docs_url": "https://dog.ceo/dog-api/documentation",
       "status": "operational",
-      "response_ms": 497,
+      "response_ms": 538,
       "http_code": 200,
       "uptime_24h": 95.8,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 614,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "operational",
@@ -1814,6 +1808,12 @@
           "status": "operational",
           "response_ms": 497,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 538,
+          "http_code": 200
         }
       ]
     },
@@ -1824,16 +1824,10 @@
       "url": "https://catfact.ninja/fact",
       "docs_url": "https://catfact.ninja",
       "status": "operational",
-      "response_ms": 809,
+      "response_ms": 459,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 609,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -2115,6 +2109,12 @@
           "status": "operational",
           "response_ms": 809,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 459,
+          "http_code": 200
         }
       ]
     },
@@ -2125,16 +2125,10 @@
       "url": "https://official-joke-api.appspot.com/random_joke",
       "docs_url": "https://github.com/15Dkatz/official_joke_api",
       "status": "down",
-      "response_ms": 70,
+      "response_ms": 72,
       "http_code": 503,
       "uptime_24h": 0,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "down",
-          "response_ms": 273,
-          "http_code": 503
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "down",
@@ -2416,6 +2410,12 @@
           "status": "down",
           "response_ms": 70,
           "http_code": 503
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "down",
+          "response_ms": 72,
+          "http_code": 503
         }
       ]
     },
@@ -2426,16 +2426,10 @@
       "url": "https://api.chucknorris.io/jokes/random",
       "docs_url": "https://api.chucknorris.io",
       "status": "operational",
-      "response_ms": 773,
+      "response_ms": 754,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 817,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -2717,6 +2711,12 @@
           "status": "operational",
           "response_ms": 773,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 754,
+          "http_code": 200
         }
       ]
     },
@@ -2727,16 +2727,10 @@
       "url": "https://api.imgflip.com/get_memes",
       "docs_url": "https://imgflip.com/api",
       "status": "operational",
-      "response_ms": 391,
+      "response_ms": 359,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 609,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -3018,6 +3012,12 @@
           "status": "operational",
           "response_ms": 391,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 359,
+          "http_code": 200
         }
       ]
     },
@@ -3028,16 +3028,10 @@
       "url": "https://bored-api.appbrewery.com/random",
       "docs_url": "https://bored-api.appbrewery.com",
       "status": "operational",
-      "response_ms": 624,
+      "response_ms": 500,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 624,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -3319,6 +3313,12 @@
           "status": "operational",
           "response_ms": 624,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 500,
+          "http_code": 200
         }
       ]
     },
@@ -3329,16 +3329,10 @@
       "url": "https://api.tvmaze.com/singlesearch/shows?q=girls",
       "docs_url": "https://www.tvmaze.com/api",
       "status": "operational",
-      "response_ms": 828,
+      "response_ms": 754,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 906,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -3620,6 +3614,12 @@
           "status": "operational",
           "response_ms": 828,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 754,
+          "http_code": 200
         }
       ]
     },
@@ -3629,17 +3629,11 @@
       "category": "Fun",
       "url": "https://uselessfacts.jsph.pl/api/v2/facts/random",
       "docs_url": "https://uselessfacts.jsph.pl",
-      "status": "degraded",
-      "response_ms": 1045,
+      "status": "operational",
+      "response_ms": 995,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1088,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -3921,6 +3915,12 @@
           "status": "degraded",
           "response_ms": 1045,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 995,
+          "http_code": 200
         }
       ]
     },
@@ -3930,17 +3930,11 @@
       "category": "Finance",
       "url": "https://api.coingecko.com/api/v3/ping",
       "docs_url": "https://www.coingecko.com/en/api/documentation",
-      "status": "degraded",
-      "response_ms": 2112,
+      "status": "operational",
+      "response_ms": 474,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 697,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -4222,6 +4216,12 @@
           "status": "degraded",
           "response_ms": 2112,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 474,
+          "http_code": 200
         }
       ]
     },
@@ -4232,16 +4232,10 @@
       "url": "https://api.frankfurter.app/latest",
       "docs_url": "https://frankfurter.dev",
       "status": "degraded",
-      "response_ms": 1585,
+      "response_ms": 1582,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1418,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -4523,6 +4517,12 @@
           "status": "degraded",
           "response_ms": 1585,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "degraded",
+          "response_ms": 1582,
+          "http_code": 200
         }
       ]
     },
@@ -4533,16 +4533,10 @@
       "url": "https://api.coinpaprika.com/v1/ping",
       "docs_url": "https://api.coinpaprika.com",
       "status": "operational",
-      "response_ms": 899,
+      "response_ms": 669,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 911,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -4824,6 +4818,12 @@
           "status": "operational",
           "response_ms": 899,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 669,
+          "http_code": 200
         }
       ]
     },
@@ -4834,16 +4834,10 @@
       "url": "https://api.coinbase.com/v2/exchange-rates?currency=USD",
       "docs_url": "https://docs.cdp.coinbase.com",
       "status": "operational",
-      "response_ms": 779,
+      "response_ms": 550,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 844,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -5125,6 +5119,12 @@
           "status": "operational",
           "response_ms": 779,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 550,
+          "http_code": 200
         }
       ]
     },
@@ -5135,16 +5135,10 @@
       "url": "https://api.binance.com/api/v3/ping",
       "docs_url": "https://binance-docs.github.io/apidocs/spot/en",
       "status": "down",
-      "response_ms": 15,
+      "response_ms": 13,
       "http_code": 451,
       "uptime_24h": 0,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1051,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "down",
@@ -5426,6 +5420,12 @@
           "status": "down",
           "response_ms": 15,
           "http_code": 451
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "down",
+          "response_ms": 13,
+          "http_code": 451
         }
       ]
     },
@@ -5436,16 +5436,10 @@
       "url": "https://jsonplaceholder.typicode.com/posts/1",
       "docs_url": "https://jsonplaceholder.typicode.com",
       "status": "operational",
-      "response_ms": 822,
+      "response_ms": 694,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 837,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -5727,6 +5721,12 @@
           "status": "operational",
           "response_ms": 822,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 694,
+          "http_code": 200
         }
       ]
     },
@@ -5737,16 +5737,10 @@
       "url": "https://api.github.com/zen",
       "docs_url": "https://docs.github.com/en/rest",
       "status": "operational",
-      "response_ms": 806,
+      "response_ms": 856,
       "http_code": 200,
       "uptime_24h": 95.8,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 953,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -6028,6 +6022,12 @@
           "status": "operational",
           "response_ms": 806,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 856,
+          "http_code": 200
         }
       ]
     },
@@ -6038,16 +6038,10 @@
       "url": "https://httpbin.org/get",
       "docs_url": "https://httpbin.org",
       "status": "operational",
-      "response_ms": 889,
+      "response_ms": 792,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 895,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -6329,6 +6323,12 @@
           "status": "operational",
           "response_ms": 889,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 792,
+          "http_code": 200
         }
       ]
     },
@@ -6339,16 +6339,10 @@
       "url": "https://reqres.in/api/users/1",
       "docs_url": "https://reqres.in",
       "status": "degraded",
-      "response_ms": 1231,
+      "response_ms": 1099,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1029,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -6630,6 +6624,12 @@
           "status": "degraded",
           "response_ms": 1231,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "degraded",
+          "response_ms": 1099,
+          "http_code": 200
         }
       ]
     },
@@ -6639,17 +6639,11 @@
       "category": "Dev Tools",
       "url": "https://api.dicebear.com/7.x/bottts/svg?seed=Felix",
       "docs_url": "https://www.dicebear.com/how-to-use/http-api",
-      "status": "degraded",
-      "response_ms": 1065,
+      "status": "operational",
+      "response_ms": 898,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1066,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -6931,6 +6925,12 @@
           "status": "degraded",
           "response_ms": 1065,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 898,
+          "http_code": 200
         }
       ]
     },
@@ -6941,16 +6941,10 @@
       "url": "https://restcountries.com/v3.1/alpha/us",
       "docs_url": "https://restcountries.com",
       "status": "degraded",
-      "response_ms": 1699,
+      "response_ms": 1678,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1427,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -7232,6 +7226,12 @@
           "status": "degraded",
           "response_ms": 1699,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "degraded",
+          "response_ms": 1678,
+          "http_code": 200
         }
       ]
     },
@@ -7242,16 +7242,10 @@
       "url": "https://api.ipify.org?format=json",
       "docs_url": "https://www.ipify.org",
       "status": "operational",
-      "response_ms": 976,
+      "response_ms": 851,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 932,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -7533,6 +7527,12 @@
           "status": "operational",
           "response_ms": 976,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 851,
+          "http_code": 200
         }
       ]
     },
@@ -7542,17 +7542,11 @@
       "category": "Geo",
       "url": "https://ipwho.is/8.8.8.8",
       "docs_url": "https://ipwhois.io/documentation",
-      "status": "degraded",
-      "response_ms": 1080,
+      "status": "operational",
+      "response_ms": 885,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1200,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -7834,6 +7828,12 @@
           "status": "degraded",
           "response_ms": 1080,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 885,
+          "http_code": 200
         }
       ]
     },
@@ -7843,17 +7843,11 @@
       "category": "Geo",
       "url": "https://api.postcodes.io/postcodes/SW1A1AA",
       "docs_url": "https://postcodes.io",
-      "status": "degraded",
-      "response_ms": 1049,
+      "status": "operational",
+      "response_ms": 931,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "operational",
-          "response_ms": 997,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -8135,6 +8129,12 @@
           "status": "degraded",
           "response_ms": 1049,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 931,
+          "http_code": 200
         }
       ]
     },
@@ -8145,16 +8145,10 @@
       "url": "https://geocoding-api.open-meteo.com/v1/search?name=Berlin&count=1",
       "docs_url": "https://open-meteo.com/en/docs/geocoding-api",
       "status": "degraded",
-      "response_ms": 1560,
+      "response_ms": 1373,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1428,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -8436,6 +8430,12 @@
           "status": "degraded",
           "response_ms": 1560,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "degraded",
+          "response_ms": 1373,
+          "http_code": 200
         }
       ]
     },
@@ -8445,17 +8445,11 @@
       "category": "Geo",
       "url": "https://api.zippopotam.us/us/90210",
       "docs_url": "https://www.zippopotam.us",
-      "status": "degraded",
-      "response_ms": 1160,
+      "status": "operational",
+      "response_ms": 924,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1069,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -8737,6 +8731,12 @@
           "status": "degraded",
           "response_ms": 1160,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "operational",
+          "response_ms": 924,
+          "http_code": 200
         }
       ]
     },
@@ -8747,16 +8747,10 @@
       "url": "https://openlibrary.org/books/OL7353617M.json",
       "docs_url": "https://openlibrary.org/developers/api",
       "status": "degraded",
-      "response_ms": 1295,
+      "response_ms": 1179,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1268,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -9038,6 +9032,12 @@
           "status": "degraded",
           "response_ms": 1295,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "degraded",
+          "response_ms": 1179,
+          "http_code": 200
         }
       ]
     },
@@ -9048,16 +9048,10 @@
       "url": "https://api.artic.edu/api/v1/artworks/129884",
       "docs_url": "https://api.artic.edu/docs",
       "status": "degraded",
-      "response_ms": 1438,
+      "response_ms": 1209,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1364,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -9339,6 +9333,12 @@
           "status": "degraded",
           "response_ms": 1438,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "degraded",
+          "response_ms": 1209,
+          "http_code": 200
         }
       ]
     },
@@ -9349,16 +9349,10 @@
       "url": "https://api.agify.io?name=michael",
       "docs_url": "https://agify.io",
       "status": "degraded",
-      "response_ms": 1414,
+      "response_ms": 1294,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1369,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -9640,6 +9634,12 @@
           "status": "degraded",
           "response_ms": 1414,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "degraded",
+          "response_ms": 1294,
+          "http_code": 200
         }
       ]
     },
@@ -9650,16 +9650,10 @@
       "url": "https://api.genderize.io?name=luc",
       "docs_url": "https://genderize.io",
       "status": "degraded",
-      "response_ms": 1504,
+      "response_ms": 1304,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1319,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -9941,6 +9935,12 @@
           "status": "degraded",
           "response_ms": 1504,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "degraded",
+          "response_ms": 1304,
+          "http_code": 200
         }
       ]
     },
@@ -9951,16 +9951,10 @@
       "url": "https://api.datamuse.com/words?rel_rhy=forget",
       "docs_url": "https://www.datamuse.com/api",
       "status": "degraded",
-      "response_ms": 1364,
+      "response_ms": 1277,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1382,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -10242,6 +10236,12 @@
           "status": "degraded",
           "response_ms": 1364,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "degraded",
+          "response_ms": 1277,
+          "http_code": 200
         }
       ]
     },
@@ -10252,16 +10252,10 @@
       "url": "https://randomuser.me/api/?results=1",
       "docs_url": "https://randomuser.me/documentation",
       "status": "degraded",
-      "response_ms": 1667,
+      "response_ms": 1346,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 1324,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -10543,6 +10537,12 @@
           "status": "degraded",
           "response_ms": 1667,
           "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "degraded",
+          "response_ms": 1346,
+          "http_code": 200
         }
       ]
     },
@@ -10553,16 +10553,10 @@
       "url": "https://api.wheretheiss.at/v1/satellites/25544",
       "docs_url": "https://wheretheiss.at/w/developer",
       "status": "degraded",
-      "response_ms": 4723,
+      "response_ms": 1577,
       "http_code": 200,
       "uptime_24h": 100,
       "history": [
-        {
-          "timestamp": "2026-12-05T06:53:55.338Z",
-          "status": "degraded",
-          "response_ms": 3491,
-          "http_code": 200
-        },
         {
           "timestamp": "2026-12-05T16:13:14.503Z",
           "status": "degraded",
@@ -10843,6 +10837,12 @@
           "timestamp": "2026-12-22T15:40:02.222Z",
           "status": "degraded",
           "response_ms": 4723,
+          "http_code": 200
+        },
+        {
+          "timestamp": "2026-12-22T21:17:22.656Z",
+          "status": "degraded",
+          "response_ms": 1577,
           "http_code": 200
         }
       ]
